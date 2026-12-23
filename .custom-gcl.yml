@@ -1,5 +1,5 @@
 # Pin `version` to the latest stable golangci-lint v2 release at build time.
-version: v2.15.0
+version: v2.16.0
 name: custom-gcl
 destination: ./build/bin
 plugins:
